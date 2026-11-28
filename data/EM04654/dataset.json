@@ -105,8 +105,8 @@
             ],
             "color": "r=0,g=204,b=255,a=255",
             "contrastLimits": [
-              0.0,
-              65535.0
+              230.0,
+              14000.0
             ],
             "showImagesIn3d": false,
             "invert": false,
@@ -123,8 +123,8 @@
             ],
             "color": "r=255,g=0,b=51,a=255",
             "contrastLimits": [
-              0.0,
-              65535.0
+              190.0,
+              5200.0
             ],
             "showImagesIn3d": false,
             "invert": false,
@@ -141,8 +141,8 @@
             ],
             "color": "r=0,g=204,b=255,a=255",
             "contrastLimits": [
-              0.0,
-              65535.0
+              340.0,
+              11000.0
             ],
             "showImagesIn3d": false,
             "invert": false,
@@ -159,8 +159,8 @@
             ],
             "color": "r=255,g=0,b=51,a=255",
             "contrastLimits": [
-              0.0,
-              65535.0
+              280.0,
+              6000.0
             ],
             "showImagesIn3d": false,
             "invert": false,
@@ -177,8 +177,8 @@
             ],
             "color": "r=255,g=255,b=255,a=255",
             "contrastLimits": [
-              17471.630999999994,
-              88465.69649999999
+              3200.0,
+              57000.0
             ],
             "showImagesIn3d": false,
             "invert": false,
@@ -195,8 +195,8 @@
             ],
             "color": "r=255,g=255,b=255,a=255",
             "contrastLimits": [
-              110.9264,
-              260.0
+              12.0,
+              220.0
             ],
             "showImagesIn3d": false,
             "invert": false,
@@ -213,8 +213,8 @@
             ],
             "color": "r=255,g=255,b=255,a=255",
             "contrastLimits": [
-              131.784,
-              242.25
+              30.0,
+              230.0
             ],
             "showImagesIn3d": false,
             "invert": false,
@@ -305,20 +305,38 @@
             "sources": [
               "EM04654_slice011_resinHiTT"
             ],
-            "color": "white",
+            "color": "r=255,g=255,b=255,a=255",
             "contrastLimits": [
-              0.0,
-              65535.0
+              3200.0,
+              57000.0
             ],
             "showImagesIn3d": false,
             "invert": false,
             "name": "EM04654_slice011_resinHiTT",
             "opacity": 1.0,
-            "visible": true
+            "visible": true,
+            "blendingMode": "sum"
           }
         }
       ],
-      "isExclusive": false
+      "isExclusive": false,
+      "viewerTransform": {
+        "normalizedAffine": [
+          -0.0011860047931163092,
+          -0.0016558211903246122,
+          5.9890342812837475e-05,
+          1.6641501225478483,
+          0.0016567843147492424,
+          -0.001186029218512133,
+          1.8397391703605563e-05,
+          -0.241382203602738,
+          1.9909844076193203e-05,
+          5.940467399621652e-05,
+          0.0020366670615496727,
+          -0.16545769216274797
+        ],
+        "timepoint": 0
+      }
     },
     "EM04654_slice011_CD16_side1_H33342-to_resinHiTT_TPS": {
       "uiSelectionGroup": "04_CD16_confocal",
@@ -328,20 +346,38 @@
             "sources": [
               "EM04654_slice011_CD16_side1_H33342-to_resinHiTT_TPS"
             ],
-            "color": "r255-g255-b255-a255",
+            "color": "r=0,g=204,b=255,a=255",
             "contrastLimits": [
-              256.0,
-              25088.0
+              230.0,
+              14000.0
             ],
             "showImagesIn3d": false,
             "invert": false,
             "name": "EM04654_slice011_CD16_side1_H33342-to_resinHiTT_TPS",
             "opacity": 1.0,
-            "visible": true
+            "visible": true,
+            "blendingMode": "sum"
           }
         }
       ],
-      "isExclusive": false
+      "isExclusive": false,
+      "viewerTransform": {
+        "normalizedAffine": [
+          -0.0011860047931163092,
+          -0.0016558211903246122,
+          5.9890342812837475e-05,
+          1.6641501225478483,
+          0.0016567843147492424,
+          -0.001186029218512133,
+          1.8397391703605563e-05,
+          -0.241382203602738,
+          1.9909844076193203e-05,
+          5.940467399621652e-05,
+          0.0020366670615496727,
+          -0.16545769216274797
+        ],
+        "timepoint": 0
+      }
     },
     "EM04654_slice011_CD16_side1_AF647-to_resinHiTT_TPS": {
       "uiSelectionGroup": "04_CD16_confocal",
@@ -351,20 +387,38 @@
             "sources": [
               "EM04654_slice011_CD16_side1_AF647-to_resinHiTT_TPS"
             ],
-            "color": "r255-g255-b255-a255",
+            "color": "r=255,g=0,b=51,a=255",
             "contrastLimits": [
-              256.0,
-              25088.0
+              190.0,
+              5200.0
             ],
             "showImagesIn3d": false,
             "invert": false,
             "name": "EM04654_slice011_CD16_side1_AF647-to_resinHiTT_TPS",
             "opacity": 1.0,
-            "visible": true
+            "visible": true,
+            "blendingMode": "sum"
           }
         }
       ],
-      "isExclusive": false
+      "isExclusive": false,
+      "viewerTransform": {
+        "normalizedAffine": [
+          -0.0011860047931163092,
+          -0.0016558211903246122,
+          5.9890342812837475e-05,
+          1.6641501225478483,
+          0.0016567843147492424,
+          -0.001186029218512133,
+          1.8397391703605563e-05,
+          -0.241382203602738,
+          1.9909844076193203e-05,
+          5.940467399621652e-05,
+          0.0020366670615496727,
+          -0.16545769216274797
+        ],
+        "timepoint": 0
+      }
     },
     "EM04654_slice011_CD16_side2_H33342-to_resinHiTT_TPS": {
       "uiSelectionGroup": "04_CD16_confocal",
@@ -374,20 +428,38 @@
             "sources": [
               "EM04654_slice011_CD16_side2_H33342-to_resinHiTT_TPS"
             ],
-            "color": "r255-g255-b255-a255",
+            "color": "r=0,g=204,b=255,a=255",
             "contrastLimits": [
-              256.0,
-              25088.0
+              340.0,
+              11000.0
             ],
             "showImagesIn3d": false,
             "invert": false,
             "name": "EM04654_slice011_CD16_side2_H33342-to_resinHiTT_TPS",
             "opacity": 1.0,
-            "visible": true
+            "visible": true,
+            "blendingMode": "sum"
           }
         }
       ],
-      "isExclusive": false
+      "isExclusive": false,
+      "viewerTransform": {
+        "normalizedAffine": [
+          -0.0011860047931163092,
+          -0.0016558211903246122,
+          5.9890342812837475e-05,
+          1.6641501225478483,
+          0.0016567843147492424,
+          -0.001186029218512133,
+          1.8397391703605563e-05,
+          -0.241382203602738,
+          1.9909844076193203e-05,
+          5.940467399621652e-05,
+          0.0020366670615496727,
+          -0.16545769216274797
+        ],
+        "timepoint": 0
+      }
     },
     "EM04654_slice011_CD16_side2_AF647-to_resinHiTT_TPS": {
       "uiSelectionGroup": "04_CD16_confocal",
@@ -397,20 +469,38 @@
             "sources": [
               "EM04654_slice011_CD16_side2_AF647-to_resinHiTT_TPS"
             ],
-            "color": "r255-g255-b255-a255",
+            "color": "r=255,g=0,b=51,a=255",
             "contrastLimits": [
-              256.0,
-              25088.0
+              280.0,
+              6000.0
             ],
             "showImagesIn3d": false,
             "invert": false,
             "name": "EM04654_slice011_CD16_side2_AF647-to_resinHiTT_TPS",
             "opacity": 1.0,
-            "visible": true
+            "visible": true,
+            "blendingMode": "sum"
           }
         }
       ],
-      "isExclusive": false
+      "isExclusive": false,
+      "viewerTransform": {
+        "normalizedAffine": [
+          -0.0011860047931163092,
+          -0.0016558211903246122,
+          5.9890342812837475e-05,
+          1.6641501225478483,
+          0.0016567843147492424,
+          -0.001186029218512133,
+          1.8397391703605563e-05,
+          -0.241382203602738,
+          1.9909844076193203e-05,
+          5.940467399621652e-05,
+          0.0020366670615496727,
+          -0.16545769216274797
+        ],
+        "timepoint": 0
+      }
     },
     "EM04654_slice011_SBFSEM_G1-to_resinHiTT": {
       "uiSelectionGroup": "03_SBFSEM",
@@ -420,10 +510,10 @@
             "sources": [
               "EM04654_slice011_SBFSEM_G1-to_resinHiTT"
             ],
-            "color": "r=255,g=255,b=0,a=255",
+            "color": "r=255,g=255,b=255,a=255",
             "contrastLimits": [
-              0.0,
-              458.97450000000003
+              12.0,
+              220.0
             ],
             "showImagesIn3d": false,
             "invert": false,
@@ -462,7 +552,24 @@
         }
       ],
       "isExclusive": false,
-      "description": ""
+      "description": "",
+      "viewerTransform": {
+        "timepoint": 0,
+        "normalizedAffine": [
+          0.0022632380505957714,
+          0,
+          0,
+          -1.221018683236056,
+          0,
+          0.0022632380505957714,
+          0,
+          -1.094709856304386,
+          0,
+          0,
+          0.0022632380505957714,
+          -0.14995650720875764
+        ]
+      }
     },
     "EM04654_slice011_SBFSEM_G0-to_resinHiTT": {
       "uiSelectionGroup": "03_SBFSEM",
@@ -474,8 +581,8 @@
             ],
             "color": "r=255,g=255,b=255,a=255",
             "contrastLimits": [
-              0.0,
-              255.0
+              30.0,
+              230.0
             ],
             "showImagesIn3d": false,
             "invert": false,
@@ -514,7 +621,24 @@
         }
       ],
       "isExclusive": false,
-      "description": ""
+      "description": "",
+      "viewerTransform": {
+        "timepoint": 0,
+        "normalizedAffine": [
+          0.002276430526587185,
+          0,
+          0,
+          -1.3728566161847027,
+          0,
+          0.002276430526587185,
+          0,
+          -1.5889381242110392,
+          0,
+          0,
+          0.002276430526587185,
+          -0.1353874654088778
+        ]
+      }
     },
     "EM04654_slice011_all_aligned": {
       "uiSelectionGroup": "01_Aligned_data",
@@ -526,8 +650,8 @@
             ],
             "color": "r=0,g=204,b=255,a=255",
             "contrastLimits": [
-              0.0,
-              65535.0
+              230.0,
+              14000.0
             ],
             "showImagesIn3d": false,
             "invert": false,
@@ -544,8 +668,8 @@
             ],
             "color": "r=255,g=0,b=51,a=255",
             "contrastLimits": [
-              0.0,
-              65535.0
+              190.0,
+              5200.0
             ],
             "showImagesIn3d": false,
             "invert": false,
@@ -562,8 +686,8 @@
             ],
             "color": "r=0,g=204,b=255,a=255",
             "contrastLimits": [
-              0.0,
-              65535.0
+              340.0,
+              11000.0
             ],
             "showImagesIn3d": false,
             "invert": false,
@@ -580,8 +704,8 @@
             ],
             "color": "r=255,g=0,b=51,a=255",
             "contrastLimits": [
-              0.0,
-              65535.0
+              280.0,
+              6000.0
             ],
             "showImagesIn3d": false,
             "invert": false,
@@ -598,8 +722,8 @@
             ],
             "color": "r=255,g=255,b=255,a=255",
             "contrastLimits": [
-              17471.630999999994,
-              88465.69649999999
+              3200.0,
+              57000.0
             ],
             "showImagesIn3d": false,
             "invert": false,
@@ -616,8 +740,8 @@
             ],
             "color": "r=255,g=255,b=255,a=255",
             "contrastLimits": [
-              110.9264,
-              260.0
+              12.0,
+              220.0
             ],
             "showImagesIn3d": false,
             "invert": false,
@@ -634,8 +758,8 @@
             ],
             "color": "r=255,g=255,b=255,a=255",
             "contrastLimits": [
-              131.784,
-              242.25
+              30.0,
+              230.0
             ],
             "showImagesIn3d": false,
             "invert": false,
