@@ -22,11 +22,11 @@ Each dataset opens on a view that overlays all its aligned images on the resin H
 | Dataset | Slice | Resin HiTT | SBF-SEM | CD16 confocal |
 | --- | --- | --- | --- | --- |
 | `EM04652_02` | `slice015` | reference | G0, G1 | side1 (H33342, AF647); side2 crops of glomeruli and peritubular capillaries |
-| `EM04654` | `slice011` | reference | G0, G1, and a blood cell mask for each | side1 and side2 (H33342, AF647) |
+| `EM04654` | `slice011` | reference | G0, G1, and a segmentation mask for each | side1 and side2 (H33342, AF647) |
 
 H33342 is the nuclear stain and AF647 the CD16 antibody label.
 Only these two slices have SBF-SEM data.
-The other CD16 slices in the BiopsyBrowser, the hydrated HiTT, autofluorescence, the segmentations and the blood cell bookmarks aren't included here.
+The other CD16 slices in the BiopsyBrowser, the hydrated HiTT, autofluorescence and the HiTT segmentations aren't included here.
 
 The views are grouped in MoBIE's menu:
 
@@ -38,7 +38,7 @@ The views are grouped in MoBIE's menu:
 The images reach resin HiTT coordinates in one of two ways, which matters if you open the OME-Zarrs directly, for example in Python or napari, instead of in MoBIE:
 
 - **Resampled (thin-plate spline):** the full-slice CD16 images (`*-to_resinHiTT_TPS`) were warped and saved as new OME-Zarrs. They're already in resin HiTT coordinates.
-- **Affine in view:** the SBF-SEM images, the SBF-SEM blood cell masks and the `EM04652_02` side2 crops are stored in their original coordinates. MoBIE applies an affine transform, defined in the `sourceTransforms` of the `*-to_resinHiTT` views in `dataset.json`. To overlay them outside MoBIE, apply that affine yourself.
+- **Affine in view:** the SBF-SEM images, their masks and the `EM04652_02` side2 crops are stored in their original coordinates. MoBIE applies an affine transform, defined in the `sourceTransforms` of the `*-to_resinHiTT` views in `dataset.json`. To overlay them outside MoBIE, apply that affine yourself.
 
 ## Data storage
 
@@ -81,7 +81,7 @@ The image data is served as OME-Zarr from the [BioImage Archive](https://www.ebi
 
 ### Relation to the BiopsyBrowser
 
-The sources and views here are copied from the BiopsyBrowser's `dataset.json` files (commit [`6ad0c32`](https://github.com/FrancisCrickInstitute/biopsy-browser/commit/6ad0c32f6471402c30c8edff08aa2f2fa364dad6)), keeping only the images listed above and the views that show them in resin HiTT coordinates, without the blood cell bookmarks.
+The sources and views here are copied from the BiopsyBrowser's `dataset.json` files (commit [`6ad0c32`](https://github.com/FrancisCrickInstitute/biopsy-browser/commit/6ad0c32f6471402c30c8edff08aa2f2fa364dad6)), keeping only the images listed above and the views that show them in resin HiTT coordinates.
 The `*_all_aligned` views keep all their other images, without the hydrated HiTT overlay.
 Source and view names are unchanged, except that `EM04652_02_slice015_CD16_side2_AF647_PTCs_ROI-to_resinHiT` is corrected to `...-to_resinHiTT`.
 Each dataset's `default` view is a copy of its `*_all_aligned` view.
