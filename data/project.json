@@ -1,0 +1,10 @@
+{
+  "datasets": [
+    "EM04652_02",
+    "EM04654"
+  ],
+  "defaultDataset": "EM04652_02",
+  "description": "CLEM course subset of the Biopsy Browser: SBF-SEM and CD16 confocal images of human kidney biopsies EM04652_02 and EM04654, aligned to resin X-ray HiTT",
+  "references": [],
+  "specVersion": "0.3.0"
+}
