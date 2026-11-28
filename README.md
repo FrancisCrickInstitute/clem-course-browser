@@ -19,20 +19,19 @@ Each dataset opens on a view that overlays all its aligned images on the resin H
 
 ## What's included
 
-| Dataset | Slice | Resin HiTT | SBF-SEM | CD16 confocal | Bookmarks |
-| --- | --- | --- | --- | --- | --- |
-| `EM04652_02` | `slice015` | reference | G0, G1 | side1 (H33342, AF647); side2 crops of glomeruli and peritubular capillaries | 26 blood cells |
-| `EM04654` | `slice011` | reference | G0, G1, and a blood cell mask for each | side1 and side2 (H33342, AF647) | 117 blood cells |
+| Dataset | Slice | Resin HiTT | SBF-SEM | CD16 confocal |
+| --- | --- | --- | --- | --- |
+| `EM04652_02` | `slice015` | reference | G0, G1 | side1 (H33342, AF647); side2 crops of glomeruli and peritubular capillaries |
+| `EM04654` | `slice011` | reference | G0, G1, and a blood cell mask for each | side1 and side2 (H33342, AF647) |
 
 H33342 is the nuclear stain and AF647 the CD16 antibody label.
 Only these two slices have SBF-SEM data.
-The other CD16 slices in the BiopsyBrowser, the hydrated HiTT, autofluorescence and the segmentations aren't included here.
+The other CD16 slices in the BiopsyBrowser, the hydrated HiTT, autofluorescence, the segmentations and the blood cell bookmarks aren't included here.
 
 The views are grouped in MoBIE's menu:
 
 - `01_Aligned_data`: all images of the slice overlaid.
-- `02_Blood_cells`: bookmarks of individual blood cells in glomeruli (`Glom_BC_*`) and peritubular capillaries (`PTC_BC_*`, `PTCs_BC_*`).
-- `03_ResinHiTT`, `04_SBFSEM`, `05_CD16_confocal`: each image on its own, in resin HiTT coordinates.
+- `02_ResinHiTT`, `03_SBFSEM`, `04_CD16_confocal`: each image on its own, in resin HiTT coordinates.
 
 ### How the images are aligned
 
@@ -82,8 +81,8 @@ The image data is served as OME-Zarr from the [BioImage Archive](https://www.ebi
 
 ### Relation to the BiopsyBrowser
 
-The sources and views here are copied from the BiopsyBrowser's `dataset.json` files (commit [`6ad0c32`](https://github.com/FrancisCrickInstitute/biopsy-browser/commit/6ad0c32f6471402c30c8edff08aa2f2fa364dad6)), keeping only the images listed above and the views that show them in resin HiTT coordinates.
-Views that also showed the hydrated HiTT keep everything else, without it.
+The sources and views here are copied from the BiopsyBrowser's `dataset.json` files (commit [`6ad0c32`](https://github.com/FrancisCrickInstitute/biopsy-browser/commit/6ad0c32f6471402c30c8edff08aa2f2fa364dad6)), keeping only the images listed above and the views that show them in resin HiTT coordinates, without the blood cell bookmarks.
+The `*_all_aligned` views keep all their other images, without the hydrated HiTT overlay.
 Source and view names are unchanged, except that `EM04652_02_slice015_CD16_side2_AF647_PTCs_ROI-to_resinHiT` is corrected to `...-to_resinHiTT`.
 Each dataset's `default` view is a copy of its `*_all_aligned` view.
 
