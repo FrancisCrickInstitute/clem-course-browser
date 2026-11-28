@@ -22,7 +22,7 @@ Each dataset opens on a view that overlays all its aligned images on the resin H
 | Dataset | Slice | Resin HiTT | SBF-SEM | CD16 confocal |
 | --- | --- | --- | --- | --- |
 | `EM04652_02` | `slice015` | reference | G0, G1 | side1 (H33342, AF647); side2 crops of glomeruli and peritubular capillaries |
-| `EM04654` | `slice011` | reference | G0, G1, and a segmentation mask for each | side1 and side2 (H33342, AF647) |
+| `EM04654` | `slice011` | reference | G0, G1 | side1 and side2 (H33342, AF647) |
 
 H33342 is the nuclear stain and AF647 the CD16 antibody label.
 Only these two slices have SBF-SEM data.
@@ -38,7 +38,7 @@ The views are grouped in MoBIE's menu:
 The images reach resin HiTT coordinates in one of two ways, which matters if you open the OME-Zarrs directly, for example in Python or napari, instead of in MoBIE:
 
 - **Resampled (thin-plate spline):** the full-slice CD16 images (`*-to_resinHiTT_TPS`) were warped and saved as new OME-Zarrs. They're already in resin HiTT coordinates.
-- **Affine in view:** the SBF-SEM images, their masks and the `EM04652_02` side2 crops are stored in their original coordinates. MoBIE applies an affine transform, defined in the `sourceTransforms` of the `*-to_resinHiTT` views in `dataset.json`. To overlay them outside MoBIE, apply that affine yourself.
+- **Affine in view:** the SBF-SEM images and the `EM04652_02` side2 crops are stored in their original coordinates. MoBIE applies an affine transform, defined in the `sourceTransforms` of the `*-to_resinHiTT` views in `dataset.json`. To overlay them outside MoBIE, apply that affine yourself.
 
 ## Data storage
 
@@ -72,9 +72,7 @@ The image data is served as OME-Zarr from the [BioImage Archive](https://www.ebi
 | `EM04654` | `EM04654_slice011_CD16_side2_AF647-to_resinHiTT_TPS` | resampled (thin-plate spline) | `https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD2606/13ff32aa-1727-4bbc-bc12-04ea4e297333/7fe03745-3c5c-43ad-a19e-ca93ec51c6a2.ome.zarr` |
 | `EM04654` | `EM04654_slice011_CD16_side2_H33342-to_resinHiTT_TPS` | resampled (thin-plate spline) | `https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD2606/43536851-5e1e-4e65-9ddd-46a1c79f5c41/3a2118e2-8299-415d-bd2b-1f1c13baa44c.ome.zarr` |
 | `EM04654` | `EM04654_slice011_SBFSEM_G0` | affine in view | `https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD2606/7c2b532c-4542-478a-a0cb-5f13177a7004/40304158-b7ab-486d-869d-7a05b55be4c0.ome.zarr` |
-| `EM04654` | `EM04654_slice011_SBFSEM_G0_blood_cells_mask` | affine in view | `https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD2606/fb7e5b93-b675-4303-bdda-8bb34c536e23/f342fb04-783a-4bd4-b1ad-3e22cae63c66.ome.zarr` |
 | `EM04654` | `EM04654_slice011_SBFSEM_G1` | affine in view | `https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD2606/ecdff653-015f-41f6-88fc-43ff0b59a928/76dd0f63-539a-44e1-9532-ddf733605493.ome.zarr` |
-| `EM04654` | `EM04654_slice011_SBFSEM_G1_blood_cells_mask` | affine in view | `https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD2606/cdf05826-74fc-45b3-9cc5-ae8bcda5be0d/5561a44d-62d6-4337-a31b-e2565489754f.ome.zarr` |
 | `EM04654` | `EM04654_slice011_resinHiTT` | reference | `https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD2606/8fd097dd-c538-4c89-8c95-9f00f841f7eb/5b16a311-46b7-4ba8-b192-01abac2f8ece.ome.zarr` |
 
 </details>

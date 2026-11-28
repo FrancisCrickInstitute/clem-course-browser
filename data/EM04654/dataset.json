@@ -69,18 +69,6 @@
         }
       }
     },
-    "EM04654_slice011_SBFSEM_G0_blood_cells_mask": {
-      "image": {
-        "imageData": {
-          "ome.zarr": {
-            "relativePath": "images/EM04654_slice011_SBFSEM_G0_blood_cells_mask.ome.zarr"
-          },
-          "ome.zarr.s3": {
-            "s3Address": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD2606/fb7e5b93-b675-4303-bdda-8bb34c536e23/f342fb04-783a-4bd4-b1ad-3e22cae63c66.ome.zarr"
-          }
-        }
-      }
-    },
     "EM04654_slice011_SBFSEM_G1": {
       "image": {
         "imageData": {
@@ -89,18 +77,6 @@
           },
           "ome.zarr.s3": {
             "s3Address": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD2606/ecdff653-015f-41f6-88fc-43ff0b59a928/76dd0f63-539a-44e1-9532-ddf733605493.ome.zarr"
-          }
-        }
-      }
-    },
-    "EM04654_slice011_SBFSEM_G1_blood_cells_mask": {
-      "image": {
-        "imageData": {
-          "ome.zarr": {
-            "relativePath": "images/EM04654_slice011_SBFSEM_G1_blood_cells_mask.ome.zarr"
-          },
-          "ome.zarr.s3": {
-            "s3Address": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD2606/cdf05826-74fc-45b3-9cc5-ae8bcda5be0d/5561a44d-62d6-4337-a31b-e2565489754f.ome.zarr"
           }
         }
       }
@@ -533,110 +509,6 @@
             ],
             "sourceNamesAfterTransform": [
               "EM04654_slice011_SBFSEM_G0-to_resinHiTT"
-            ]
-          }
-        }
-      ],
-      "isExclusive": false,
-      "description": ""
-    },
-    "EM04654_slice011_SBFSEM_G0_blood_cells_mask-to_resinHiTT": {
-      "uiSelectionGroup": "03_SBFSEM",
-      "sourceDisplays": [
-        {
-          "imageDisplay": {
-            "sources": [
-              "EM04654_slice011_SBFSEM_G0_blood_cells_mask-to_resinHiTT"
-            ],
-            "color": "r=255,g=0,b=51,a=255",
-            "contrastLimits": [
-              71.0,
-              86.0
-            ],
-            "showImagesIn3d": false,
-            "invert": false,
-            "name": "EM04654_slice011_SBFSEM_G0_blood_cells_mask-to_resinHiTT",
-            "opacity": 1.0,
-            "visible": true,
-            "blendingMode": "sum"
-          }
-        }
-      ],
-      "sourceTransforms": [
-        {
-          "affine": {
-            "parameters": [
-              -0.5816348901523898,
-              0.8060852195967647,
-              0.025329102395691215,
-              577.5445567490781,
-              -0.804870358891023,
-              -0.5744447807952985,
-              0.06020461766618326,
-              837.5199200858964,
-              0.022503659363545866,
-              0.007781585390706937,
-              1.0260450527848797,
-              25.46626912745447
-            ],
-            "name": "_to_resinHiTT",
-            "sources": [
-              "EM04654_slice011_SBFSEM_G0_blood_cells_mask"
-            ],
-            "sourceNamesAfterTransform": [
-              "EM04654_slice011_SBFSEM_G0_blood_cells_mask-to_resinHiTT"
-            ]
-          }
-        }
-      ],
-      "isExclusive": false,
-      "description": ""
-    },
-    "EM04654_slice011_SBFSEM_G1_blood_cells_mask-to_resinHiTT": {
-      "uiSelectionGroup": "03_SBFSEM",
-      "sourceDisplays": [
-        {
-          "imageDisplay": {
-            "sources": [
-              "EM04654_slice011_SBFSEM_G1_blood_cells_mask-to_resinHiTT"
-            ],
-            "color": "r=255,g=255,b=51,a=255",
-            "contrastLimits": [
-              71.88924957288,
-              226.09081931999998
-            ],
-            "showImagesIn3d": false,
-            "invert": false,
-            "name": "EM04654_slice011_SBFSEM_G1_blood_cells_mask-to_resinHiTT",
-            "opacity": 1.0,
-            "visible": true,
-            "blendingMode": "sum"
-          }
-        }
-      ],
-      "sourceTransforms": [
-        {
-          "affine": {
-            "parameters": [
-              -0.5817138644924464,
-              0.80396860653155,
-              0.006443787609801246,
-              536.5147105546991,
-              -0.8066515198767426,
-              -0.5742773874898225,
-              -0.05226208990366821,
-              627.1397712505895,
-              0.021364617711799316,
-              0.015673279475418925,
-              -1.0225376960721935,
-              93.36627938734244
-            ],
-            "name": "_to_resinHiTT",
-            "sources": [
-              "EM04654_slice011_SBFSEM_G1_blood_cells_mask"
-            ],
-            "sourceNamesAfterTransform": [
-              "EM04654_slice011_SBFSEM_G1_blood_cells_mask-to_resinHiTT"
             ]
           }
         }
