@@ -31,7 +31,10 @@ The other CD16 slices in the BiopsyBrowser, the hydrated HiTT, autofluorescence 
 The views are grouped in MoBIE's menu:
 
 - `01_Aligned_data`: all images of the slice overlaid.
-- `02_ResinHiTT`, `03_SBFSEM`, `04_CD16_confocal`: each image on its own, in resin HiTT coordinates.
+- `02_ResinHiTT`, `03_SBFSEM`, `04_CD16_confocal`: each image on its own, in resin HiTT coordinates. These views add to what's already shown, and move the camera to the image.
+
+An image looks the same in every view: H33342 in cyan, AF647 in red, and the resin HiTT and SBF-SEM in grey.
+Contrast limits were set from each image's intensity distribution, so adjust them in MoBIE if a region you're looking at is too bright or dark.
 
 ### How the images are aligned
 
